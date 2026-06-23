@@ -1,0 +1,63 @@
+
+
+body {
+  margin: 0;
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  background-color: #f7f9fa;
+  color: #333;
+}
+
+.menu-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+
+.menu-title {
+  font-size: 20px;
+  margin-bottom: 24px;
+  font-weight: bold;
+}
+
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  
+} 
+
+
+.card-header {
+  display: grid;
+  align-items: center;
+  border-bottom: 1px solid #e0e0e0;
+  padding-bottom: 12px;
+  margin-bottom: 12px;
+}
+
+
+
+.card-header h3 {
+  font-size: 15px;
+  margin: 0;
+  flex-grow: 1;
+  font-weight: bold;
+}
+
+.sub-links {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sub-links li {
+  margin-bottom: 10%;
+}
+
+
+.text-box {
+  display: block;    
+  color: #666;       
+  font-size: 13px;   
+  line-height: 1.4;  
+}

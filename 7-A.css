@@ -1,0 +1,103 @@
+body {
+  margin: 0;
+  padding: 30px;
+  font-family:  'Hiragino Kaku Gothic ProN', 'Segoe UI', sans-serif;
+  background-color: #f7f5f0;
+}
+
+/* 全体を囲う背景グレーのボックス */
+.game-board {
+  display: block;
+  background-color: #ebe7df;
+  border-radius: 12px;
+  padding: 40px 30px;
+  max-width: 1000px;
+  margin: 0 auto;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.title {
+  margin: 0 0 15px 0;
+  font-size: 26px;
+  font-weight: bold;
+  color: #2c3539;
+}
+
+.line {
+  border: 0;
+  border-top: 2px solid #d3cbd0;
+  margin-bottom: 30px;
+}
+
+/* inline-block要素：キャラクターカードを3つ横並びにする */
+.char-card {
+  display: inline-block;
+  width: 30%;
+  margin: 0 1.5%;
+  background-color: #ffffff;
+  border: 1px solid #dcd6cd;
+  border-radius: 16px;
+  padding: 30px 24px;
+  box-sizing: border-box;
+  vertical-align: top;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.02);
+}
+
+/* カード内のテキスト配置 */
+.job {
+  display: block;
+  font-size: 13px;
+  color:  #8a8279;
+  margin-bottom: 8px;
+}
+
+.name {
+  display: block;
+  font-size: 28px;
+  font-weight: bold;
+  color: #2c3539;
+  margin-bottom: 25px;
+}
+
+/* ステータスの行 */
+.status-row {
+  display: block;
+  margin-bottom: 14px;
+}
+
+.status-label {
+  display: inline-block;
+   width: 70px, 70px; 
+  font-size: 13px;
+  color: #a0aec0;
+  margin-right: 8px;
+}
+
+.status-value {
+  display: inline-block;
+  font-size: 20px;
+  font-weight: bold;
+  color: #2c3539;
+}
+
+/* 下部のバッジエリア */
+.badge-area {
+  display: block;
+  margin-top: 30px;
+}
+
+.badge {
+  display: inline-block;
+  font-size: 12px;
+  color: #ffffff;
+  padding: 6px 16px;
+  border-radius: 20px;
+  font-weight: bold;
+  margin-right: 6px;
+}
+
+/* じじばば色 */
+.badge-red   { background-color: #9e3d3d; } 
+.badge-green { background-color: #4a6741; } 
+.badge-blue  { background-color: #3b597a; } 
+.badge-dark  { background-color: #4a474d; } 
